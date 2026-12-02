@@ -1,0 +1,14 @@
+# Blender 5.0.1 MTL File: 'A.blend'
+# www.blender.org
+
+newmtl Material_#24
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 1
+map_Kd ../../images/TEXTURAS_DESCARGADAS/cangreamiguito_low_Material__24_BaseColor.png
+map_Ns ../../images/TEXTURAS_DESCARGADAS/cangreamiguito_low_Material__24_Roughness.png
+map_refl ../../images/TEXTURAS_DESCARGADAS/cangreamiguito_low_Material__24_Metallic.png
+map_Bump -bm 1.000000 ../../../../../../patty-pal-spongebob/textures/cangreamiguito_low_Material__24_Normal.png

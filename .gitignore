@@ -1,0 +1,23 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+
+# Binarios y librerías compiladas
+*.exe
+*.dll
+*.lib
+*.zip
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
